@@ -1,0 +1,28 @@
+Architectures: aarch64 arm
+Codename: stable
+Components: main
+Date: Thu, 17 Dec 2026 19:04:12 +0000
+Description: CodeForge package repository (prefix com.codeforge.app)
+Label: CodeForge Mobile Repository
+Origin: CodeForge
+Suite: stable
+MD5Sum:
+ 3fbcdddaa01be5ca5a9e0c2cb339379a           327809 main/binary-aarch64/Packages
+ 6dace1221f7f58466d4a41cc216b706d           125818 main/binary-aarch64/Packages.gz
+ 4385cfaf2c21865ac62f4e8e328bdfc0           313254 main/binary-arm/Packages
+ da7007fd3a4db243fba4022d7c5ae568           121453 main/binary-arm/Packages.gz
+SHA1:
+ 47c9eb9999aa1af3e3c839ae573ca50373c907c5           327809 main/binary-aarch64/Packages
+ 95d0e1cabdd49605ffb7cffa9840186aca468b5e           125818 main/binary-aarch64/Packages.gz
+ cd66acbea97727b2050a2459a56d39c690289bb9           313254 main/binary-arm/Packages
+ af6e3faf5f3a3473621d350e2e15877b9041824f           121453 main/binary-arm/Packages.gz
+SHA256:
+ 499b7c100d8d672588faaec7d2e16c106276cfd577662f4b2858a2f62706caf6           327809 main/binary-aarch64/Packages
+ f2fe5bc5f8a756936f7606a696207fe8bbe08560fc3b79f6a273ef09f832c3d0           125818 main/binary-aarch64/Packages.gz
+ 13e45aae98eb758290a0a78c4a1984eb32b766aa38b82fbfc51a22c074026d93           313254 main/binary-arm/Packages
+ f64e67d3e911a1ed1c149dadb8d51120f681f1afa5b7de488b928a372db25395           121453 main/binary-arm/Packages.gz
+SHA512:
+ 558bb08249e13e8bd929a7d462257149d1753cd76baa2ce9e7d9594d742837debfb648dc0b35a98585af97035c5ad5a49d61b3ddf1b68b1437bc2c771449fb4a           327809 main/binary-aarch64/Packages
+ 2b73d88b9fe0b917611370aeac26742331f37b87d402ba795a7910dc74cf9d5cf4940f91abf3f0d2223b285f9f64d76c34838d996e701edfa23fda7f6ffcaaac           125818 main/binary-aarch64/Packages.gz
+ 5f432a66b679b64635eb690a9f757b7617d3a44f8d153798a3d30d4b5f7f85e4f702b4432efe487ef8d0f0f405ea578b0a11a5b490627be4319407e15c5c302c           313254 main/binary-arm/Packages
+ 61dbbb80c5a14442027e1b5e4df30ece085cbd7d62bde72d10cbed8d359bdc7a39415ef3c47c8c68fce0bd339cd533f65469f7f6e5ef9b667eff593a53220e13           121453 main/binary-arm/Packages.gz
